@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.2234aefb.css",
-    "main.js": "/static/js/main.f958ad60.js",
+    "main.js": "/static/js/main.ae31eb3e.js",
     "static/css/64.bba8fa55.chunk.css": "/static/css/64.bba8fa55.chunk.css",
     "static/js/64.e48752f6.chunk.js": "/static/js/64.e48752f6.chunk.js",
     "static/css/769.b3cbb36b.chunk.css": "/static/css/769.b3cbb36b.chunk.css",
@@ -9,7 +9,6 @@
     "static/media/Montserrat-Regular.ttf": "/static/media/Montserrat-Regular.3cd786652b8a2e9d41f2.ttf",
     "static/media/wikilens.png": "/static/media/wikilens.2df7c5f4ebf865efa2d7.png",
     "static/media/uno-detector.png": "/static/media/uno-detector.47122d9e3f94c3d12826.png",
-    "static/media/resume.pdf": "/static/media/resume.84fda2df1f55c589fc0e.pdf",
     "static/media/Agustina.woff": "/static/media/Agustina.eb0c59dda4cc308cba96.woff",
     "static/media/manOnTable.svg": "/static/media/manOnTable.8f117eb207e57ed8f89d67d595aceb45.svg",
     "static/media/raycaster.png": "/static/media/raycaster.aeb59a049861ca362e70.png",
@@ -24,7 +23,7 @@
     "index.html": "/index.html",
     "static/media/talksCardBack.svg": "/static/media/talksCardBack.73ed1545d58273ba64b0.svg",
     "main.2234aefb.css.map": "/static/css/main.2234aefb.css.map",
-    "main.f958ad60.js.map": "/static/js/main.f958ad60.js.map",
+    "main.ae31eb3e.js.map": "/static/js/main.ae31eb3e.js.map",
     "64.bba8fa55.chunk.css.map": "/static/css/64.bba8fa55.chunk.css.map",
     "64.e48752f6.chunk.js.map": "/static/js/64.e48752f6.chunk.js.map",
     "769.b3cbb36b.chunk.css.map": "/static/css/769.b3cbb36b.chunk.css.map",
@@ -32,6 +31,6 @@
   },
   "entrypoints": [
     "static/css/main.2234aefb.css",
-    "static/js/main.f958ad60.js"
+    "static/js/main.ae31eb3e.js"
   ]
 }
